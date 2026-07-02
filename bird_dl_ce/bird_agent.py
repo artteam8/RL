@@ -4,7 +4,7 @@ import random
 import math
 import pyfiglet
 
-import numpy as np
+#import numpy as np
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -130,7 +130,7 @@ class CEModel(nn.Module):
 
 # custom quantile; minimal value from the list that is strictly greater than Q% others
 def strict_quantile(data, q):
-    sorted_data = np.sort(data)
+    sorted_data = sorted(data)
     n = len(sorted_data)
     if q == 0:
         return sorted_data[0]
